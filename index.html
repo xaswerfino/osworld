@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kolme käyttöjärjestelmää</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"> 
+
+<style>
+    .card {
+        transition: transform 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+    }
+</style>
+
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="index.html">
+            Kolme käyttöjärjestelmää
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainMenu">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainMenu">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Kotisivu</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="windows.html">Windows</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="macos.html">macOS</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="linux.html">Linux</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main class="container py-5">
+
+<h1 class="display-4 fw-bold text-center mb-4">
+    Käyttöjärjestelmät
+</h1>
+
+<h3>Windows 11 – Microsoftin käyttöjärjestelmä</h3>
+
+<p class="lead text-center mb-5">Windows 11 on Microsoftin kehittämä käyttöjärjestelmä, joka on suunniteltu nykyaikaisille pöytätietokoneille ja kannettaville tietokoneille. Se tarjoaa laajan valikoiman ohjelmistoja, kattavan laitetuen ja monipuoliset ominaisuudet niin kotiin, opiskeluun kuin työelämään. Windowsin pitkä historia näkyy sen asemassa yhtenä maailman käytetyimmistä tietokoneiden käyttöjärjestelmistä. Tulevaisuudessa sen kehityksessä korostuvat tietoturva, pilvipalvelut ja tekoäly.</p>
+
+
+<h3>macOS – Applen tietokoneiden käyttöjärjestelmä</h3>
+
+<p class="lead text-center mb-5">macOS on Applen Mac-tietokoneille kehittämä käyttöjärjestelmä, jossa yhdistyvät graafinen käyttöliittymä, Unix-pohjainen teknologia ja tiivis yhteys Applen laitteisiin. Se soveltuu monipuolisesti päivittäiseen tietokonekäyttöön, ohjelmointiin sekä luovaan työhön, kuten musiikin tuotantoon ja videoeditointiin. macOS vahvuuksia ovat yhtenäinen käyttökokemus, tietoturva ja Applen laitteiden välinen yhteistoiminta. Tulevaisuuden kehityksessä painottuvat muun muassa tekoäly, energiatehokkuus ja ekosysteemin integraatio.</p>
+
+
+<h3>Linux – avoin ja monipuolinen käyttöjärjestelmä</h3>
+
+<p class="lead text-center mb-5">Linux on avoimeen lähdekoodiin perustuva käyttöjärjestelmäydin, jonka ympärille on kehitetty lukuisia erilaisia käyttöjärjestelmäjakeluita. Tunnettuja vaihtoehtoja ovat esimerkiksi Debian, Ubuntu, Fedora ja Linux Mint. Linux soveltuu niin tavalliseen tietokonekäyttöön kuin palvelimiin, supertietokoneisiin ja sulautettuihin järjestelmiin. Sen vahvuuksia ovat joustavuus, muokattavuus ja laajat mahdollisuudet vaikuttaa järjestelmän toimintaan. Tulevaisuudessa Linuxin merkitys säilyy vahvana erityisesti palvelimissa, ohjelmistokehityksessä ja avoimissa teknologiaratkaisuissa..</p>
+
+<h1 class="display-4 fw-bold text-center mb-4">
+    Käyttöjärjestelmät
+</h1>
+
+<div class="row g-4 mt-3">
+
+    <div class="col-12 col-md-4">
+        <div class="card h-100 shadow-sm">
+    <img src="hp2.jpg" class="card-img-top" alt="Windows" style="height: 200px; object-fit: cover;">
+
+    <div class="card-body">
+        <h2 class="card-title">Windows</h2>
+        <p class="card-text">
+            Windows on suosittu tietokoneiden käyttöjärjestelmä.
+        </p>
+        <a href="windows.html" class="btn btn-primary">Lue lisää</a>
+    </div>
+</div>
+    </div>
+
+    <div class="col-12 col-md-4">
+        <div class="card h-100 shadow-sm">
+    <img src="debian2.jpg" class="card-img-top" alt="macOS" style="height: 200px; object-fit: cover;">
+
+    <div class="card-body">
+        <h2 class="card-title">macOS</h2>
+        <p class="card-text">
+            macOS on Applen kehittämä käyttöjärjestelmä Mac-tietokoneille.
+        </p>
+        <a href="macos.html" class="btn btn-primary">Lue lisää</a>
+    </div>
+</div>
+    </div>
+
+    <div class="col-12 col-md-4">
+        <div class="card h-100 shadow-sm">
+    <img src="hiirimatto2.jpg" class="card-img-top" alt="Linux" style="height: 200px; object-fit: cover;">
+
+    <div class="card-body">
+        <h2 class="card-title">Linux</h2>
+        <p class="card-text">
+            Linux on avoimen lähdekoodin käyttöjärjestelmä.
+        </p>
+        <a href="linux.html" class="btn btn-primary">Lue lisää</a>
+    </div>
+</div>
+    </div>
+
+</div>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

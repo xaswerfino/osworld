@@ -1,0 +1,9 @@
+.os-image {
+    width: 100%;
+    max-width: 400px;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    margin: 30px auto;
+    border-radius: 12px;
+}
